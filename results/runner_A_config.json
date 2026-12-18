@@ -1,0 +1,114 @@
+{
+ "repo": "shavkatbekk/UzbekNet-2.0",
+ "revision": "5b5cc08d7289c44ac7a60c87362bc738121f25c5",
+ "models": {
+  "clip": [
+   "openai/clip-vit-large-patch14-336",
+   "dual"
+  ],
+  "siglip": [
+   "google/siglip-so400m-patch14-384",
+   "dual"
+  ],
+  "dinov2": [
+   "facebook/dinov2-large",
+   "vision"
+  ],
+  "convnext": [
+   "facebook/convnext-large-224-22k-1k",
+   "vision"
+  ]
+ },
+ "templates": {
+  "name": [
+   "a photo of {n}, a traditional Uzbek dish.",
+   "a close-up food photograph of {n}.",
+   "a plate of {n}, Uzbek cuisine.",
+   "traditional Central Asian food, {n}.",
+   "a restaurant or home-cooked serving of {n}."
+  ],
+  "gloss": [
+   "a photo of {g}.",
+   "a close-up food photograph of {g}.",
+   "a plate of {g}.",
+   "traditional Central Asian food: {g}.",
+   "a serving of {g}."
+  ],
+  "name+gloss": [
+   "a photo of {n}, {g}.",
+   "a close-up food photograph of {n}, {g}.",
+   "a plate of {n} ({g}), Uzbek cuisine.",
+   "traditional Central Asian food, {n}: {g}.",
+   "a serving of {n}, {g}."
+  ]
+ },
+ "glosses": {
+  "Achichuk": "a salad of thinly sliced tomato and onion",
+  "Chuchvara": "small boiled dumplings, often served in broth",
+  "Manti": "large steamed dumplings with a meat filling",
+  "Mastava": "a rice and vegetable soup",
+  "Moshkichiri": "a dish of rice and mung beans",
+  "Non": "round Uzbek flatbread baked in a tandoor",
+  "Norin": "hand-cut noodles with thin slices of boiled meat",
+  "Perashki": "a fried stuffed bun",
+  "Qatlama Somsa": "a flaky layered pastry",
+  "Qozon Kabob": "meat and potatoes fried in a cauldron",
+  "Shashlik": "grilled meat skewers",
+  "Sho'rva": "a meat and vegetable soup",
+  "Suyuq Lag'mon": "a noodle soup with meat and vegetables",
+  "Tandir Somsa": "a baked pastry with a meat filling",
+  "Ko'k Somsa": "a thin pastry filled with chopped greens",
+  "Xonim": "a steamed rolled dough with a filling",
+  "Buxoro Oshi Sofi": "boiled rice mixed with yellow carrot, onion, meat, oil, and eggs cooked separately",
+  "Samarkand Palov": "a layered plov in which nothing is stirred: the rice stays pale, and the carrots and meat are served on top of it",
+  "To'y Palov": "amber-yellow long-grain rice, large chunks of tender beef, lamb, halved quail eggs, and horsemeat sausage on top",
+  "Xorazm Palov": "a white and yellowish rice with bigger carrots and more colored meat on top",
+  "Zigir Palov": "unmixed dish with dark-amber sheen, large deeply browned chunks of meat or lamb on top"
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_boot": 2000,
+ "c_grid": [
+  0.1,
+  1,
+  10,
+  100,
+  1000,
+  10000
+ ],
+ "class_names": [
+  "Achichuk",
+  "Buxoro Oshi Sofi",
+  "Chuchvara",
+  "Ko'k Somsa",
+  "Manti",
+  "Mastava",
+  "Moshkichiri",
+  "Non",
+  "Norin",
+  "Perashki",
+  "Qatlama Somsa",
+  "Qozon Kabob",
+  "Samarkand Palov",
+  "Shashlik",
+  "Sho'rva",
+  "Suyuq Lag'mon",
+  "Tandir Somsa",
+  "To'y Palov",
+  "Xonim",
+  "Xorazm Palov",
+  "Zigir Palov"
+ ],
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "sklearn": "1.9.1",
+  "datasets": "5.2.0"
+ }
+}

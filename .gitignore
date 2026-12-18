@@ -1,0 +1,20 @@
+# secrets
+.env
+*.key
+*token*
+secrets*
+# data and weights (live on Hugging Face)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.onnx
+*.safetensors
+*.pt
+*.bin
+UzbekNet/
+uzbeknet_captions.jsonl
+# python / notebooks / os
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

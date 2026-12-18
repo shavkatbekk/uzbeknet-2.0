@@ -1,0 +1,211 @@
+id,split,label,caption_accurate_0_1,ingredients_accurate_0_1,no_name_leakage_0_1
+1,train,Achichuk,1,1,1
+2,train,Achichuk,1,1,1
+3,train,Achichuk,1,1,1
+4,train,Achichuk,1,1,1
+5,train,Achichuk,1,1,1
+6,train,Achichuk,1,1,1
+7,train,Achichuk,1,1,1
+8,test,Achichuk,1,1,1
+9,train,Achichuk,1,1,1
+10,test,Achichuk,1,1,1
+11,test,Buxoro Oshi Sofi,0,0,1
+12,train,Buxoro Oshi Sofi,1,1,1
+13,train,Buxoro Oshi Sofi,1,1,1
+14,train,Buxoro Oshi Sofi,1,1,1
+15,train,Buxoro Oshi Sofi,1,1,1
+16,train,Buxoro Oshi Sofi,1,1,1
+17,train,Buxoro Oshi Sofi,1,0,1
+18,train,Buxoro Oshi Sofi,1,1,1
+19,train,Buxoro Oshi Sofi,1,1,1
+20,train,Buxoro Oshi Sofi,1,1,1
+21,train,Chuchvara,1,1,1
+22,validation,Chuchvara,1,0,1
+23,train,Chuchvara,1,1,1
+24,validation,Chuchvara,1,1,1
+25,train,Chuchvara,1,1,1
+26,train,Chuchvara,1,1,1
+27,train,Chuchvara,1,1,1
+28,train,Chuchvara,1,1,1
+29,train,Chuchvara,1,1,1
+30,train,Chuchvara,1,1,1
+31,train,Ko'k Somsa,1,1,1
+32,train,Ko'k Somsa,1,1,1
+33,test,Ko'k Somsa,1,1,1
+34,train,Ko'k Somsa,1,1,1
+35,train,Ko'k Somsa,1,0,1
+36,train,Ko'k Somsa,1,1,1
+37,train,Ko'k Somsa,1,1,1
+38,train,Ko'k Somsa,1,1,1
+39,train,Ko'k Somsa,1,1,1
+40,train,Ko'k Somsa,1,1,1
+41,train,Manti,1,1,1
+42,train,Manti,0,1,1
+43,train,Manti,1,1,1
+44,train,Manti,1,0,1
+45,test,Manti,1,1,1
+46,train,Manti,1,0,1
+47,train,Manti,1,1,1
+48,train,Manti,1,1,1
+49,test,Manti,1,0,1
+50,train,Manti,1,1,1
+51,validation,Mastava,1,1,1
+52,test,Mastava,1,1,1
+53,train,Mastava,1,1,1
+54,train,Mastava,1,1,1
+55,train,Mastava,1,1,1
+56,test,Mastava,1,0,1
+57,train,Mastava,1,1,1
+58,train,Mastava,1,1,1
+59,train,Mastava,1,1,1
+60,train,Mastava,1,0,1
+61,train,Moshkichiri,0,1,1
+62,validation,Moshkichiri,1,1,1
+63,train,Moshkichiri,1,1,1
+64,validation,Moshkichiri,1,1,1
+65,train,Moshkichiri,1,0,1
+66,train,Moshkichiri,0,0,1
+67,test,Moshkichiri,1,1,1
+68,test,Moshkichiri,1,0,0
+69,train,Moshkichiri,1,1,1
+70,train,Moshkichiri,1,1,1
+71,train,Non,1,1,1
+72,test,Non,1,1,1
+73,validation,Non,1,1,1
+74,train,Non,1,1,1
+75,validation,Non,1,1,1
+76,validation,Non,1,1,1
+77,train,Non,1,1,1
+78,train,Non,1,1,1
+79,train,Non,1,1,1
+80,train,Non,1,1,1
+81,train,Norin,1,1,1
+82,validation,Norin,1,0,1
+83,train,Norin,1,1,1
+84,train,Norin,1,1,1
+85,train,Norin,1,1,1
+86,train,Norin,1,0,1
+87,train,Norin,1,1,1
+88,test,Norin,1,1,1
+89,test,Norin,1,1,1
+90,train,Norin,1,1,1
+91,validation,Perashki,1,1,1
+92,train,Perashki,1,1,1
+93,train,Perashki,1,1,1
+94,validation,Perashki,1,1,1
+95,train,Perashki,1,1,1
+96,test,Perashki,1,1,1
+97,validation,Perashki,1,1,1
+98,validation,Perashki,1,0,1
+99,train,Perashki,1,1,1
+100,train,Perashki,1,1,1
+101,train,Qatlama Somsa,1,1,1
+102,train,Qatlama Somsa,1,1,1
+103,validation,Qatlama Somsa,1,1,1
+104,train,Qatlama Somsa,1,1,1
+105,train,Qatlama Somsa,1,1,1
+106,train,Qatlama Somsa,1,1,1
+107,test,Qatlama Somsa,1,1,1
+108,test,Qatlama Somsa,1,1,1
+109,validation,Qatlama Somsa,1,1,1
+110,test,Qatlama Somsa,1,1,1
+111,train,Qozon Kabob,1,1,1
+112,train,Qozon Kabob,1,1,1
+113,train,Qozon Kabob,1,1,1
+114,train,Qozon Kabob,1,1,1
+115,train,Qozon Kabob,1,1,1
+116,test,Qozon Kabob,1,1,1
+117,validation,Qozon Kabob,1,1,1
+118,validation,Qozon Kabob,1,1,1
+119,train,Qozon Kabob,1,1,1
+120,train,Qozon Kabob,1,1,1
+121,test,Samarkand Palov,1,1,1
+122,test,Samarkand Palov,1,1,1
+123,train,Samarkand Palov,1,1,1
+124,train,Samarkand Palov,1,1,1
+125,train,Samarkand Palov,1,1,1
+126,train,Samarkand Palov,1,1,1
+127,train,Samarkand Palov,1,1,1
+128,validation,Samarkand Palov,1,1,1
+129,test,Samarkand Palov,1,0,1
+130,train,Samarkand Palov,1,1,1
+131,train,Shashlik,1,0,1
+132,train,Shashlik,1,1,1
+133,test,Shashlik,1,0,1
+134,train,Shashlik,1,1,1
+135,validation,Shashlik,1,1,1
+136,train,Shashlik,1,1,1
+137,validation,Shashlik,1,1,1
+138,train,Shashlik,1,0,1
+139,test,Shashlik,1,1,1
+140,train,Shashlik,1,0,1
+141,validation,Sho'rva,1,1,1
+142,test,Sho'rva,1,1,1
+143,train,Sho'rva,1,1,1
+144,validation,Sho'rva,1,1,1
+145,train,Sho'rva,1,1,1
+146,validation,Sho'rva,1,1,1
+147,train,Sho'rva,1,1,1
+148,train,Sho'rva,1,1,1
+149,train,Sho'rva,1,1,1
+150,train,Sho'rva,1,1,1
+151,train,Suyuq Lag'mon,1,1,1
+152,train,Suyuq Lag'mon,1,1,1
+153,train,Suyuq Lag'mon,1,1,1
+154,train,Suyuq Lag'mon,1,1,1
+155,test,Suyuq Lag'mon,1,1,1
+156,validation,Suyuq Lag'mon,1,0,1
+157,test,Suyuq Lag'mon,1,1,1
+158,train,Suyuq Lag'mon,1,1,1
+159,train,Suyuq Lag'mon,1,1,1
+160,validation,Suyuq Lag'mon,1,1,1
+161,train,Tandir Somsa,1,1,1
+162,train,Tandir Somsa,1,1,1
+163,test,Tandir Somsa,1,1,1
+164,train,Tandir Somsa,1,1,1
+165,test,Tandir Somsa,1,1,1
+166,validation,Tandir Somsa,1,1,1
+167,train,Tandir Somsa,1,1,1
+168,test,Tandir Somsa,1,0,1
+169,validation,Tandir Somsa,1,1,1
+170,train,Tandir Somsa,1,1,1
+171,train,To'y Palov,1,1,1
+172,train,To'y Palov,1,1,1
+173,validation,To'y Palov,1,1,1
+174,train,To'y Palov,1,1,1
+175,test,To'y Palov,1,1,1
+176,test,To'y Palov,1,1,1
+177,train,To'y Palov,1,1,1
+178,train,To'y Palov,1,1,1
+179,test,To'y Palov,1,1,1
+180,train,To'y Palov,1,1,1
+181,train,Xonim,0,1,0
+182,train,Xonim,1,1,1
+183,train,Xonim,1,1,1
+184,train,Xonim,1,1,1
+185,train,Xonim,1,1,1
+186,validation,Xonim,1,1,1
+187,train,Xonim,1,1,1
+188,test,Xonim,1,1,1
+189,validation,Xonim,1,1,1
+190,train,Xonim,1,1,1
+191,test,Xorazm Palov,1,1,1
+192,train,Xorazm Palov,1,1,1
+193,test,Xorazm Palov,1,1,1
+194,train,Xorazm Palov,1,1,1
+195,test,Xorazm Palov,1,1,1
+196,validation,Xorazm Palov,1,1,1
+197,train,Xorazm Palov,1,1,1
+198,train,Xorazm Palov,1,1,1
+199,train,Xorazm Palov,1,1,1
+200,train,Xorazm Palov,1,1,1
+201,train,Zigir Palov,1,1,1
+202,test,Zigir Palov,1,0,1
+203,train,Zigir Palov,1,1,1
+204,train,Zigir Palov,1,1,1
+205,train,Zigir Palov,1,1,1
+206,train,Zigir Palov,1,1,1
+207,validation,Zigir Palov,1,0,1
+208,validation,Zigir Palov,1,1,1
+209,validation,Zigir Palov,1,1,1
+210,train,Zigir Palov,1,1,1
